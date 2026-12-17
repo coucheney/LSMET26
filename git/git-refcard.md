@@ -12,15 +12,15 @@
 
 Deux façons de créer un dépôt:
 
-"""
+```
 git init
-"""
+```
 
 ou 
 
-"""
+```
 git clone
-"""
+```
 
 
 ## Enregistrer les modifications pour la validation
