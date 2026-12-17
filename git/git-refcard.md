@@ -9,7 +9,19 @@
 
 
 ## Créer un dépôt
-TODO: compléter avec les 2 façons de créer un dépôt localement
+
+Deux façons de créer un dépôt:
+
+"""
+git init
+"""
+
+ou 
+
+"""
+git clone
+"""
+
 
 ## Enregistrer les modifications pour la validation
 
